@@ -18,10 +18,7 @@ In order to install in your project you'll want to:
 6. Select the ``PSXRenderPipelineAsset.asset`` file inside your ``Packages/com.hauntedpsx.render-pipelines.psx/Runtime/RenderPipeline/`` folder and drag it into the property field in the inspector window displayed in step 5.
 
 ### Updating via Release .zip extraction into your Packages Folder.
-If you have previously installed an old version of HPSXRP via the Release .zip extraction into your Packages Folder method and would like to upgrade to the latest version:
-1. Close Unity.
-2. Delete the ``com.hauntedpsx.render-pipelines.psx`` folder inside the ``[Your Project Directory]/Packages/`` folder.
-3. Repeat the installation instructions above.
+If you have previously installed an old version of HPSXRP via the Release .zip extraction into your Packages Folder method and would like to upgrade to the latest version: [Updating via Release .zip Extraction into your Packages Folder](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Updating-Guide#updating-via-release-zip-extraction-into-your-packages-folder)
 ***
 
 ***
@@ -37,10 +34,7 @@ In order to install in your project you'll want to:
 
 ### Updating via Git URL in Packages.json file. Requires Git + Git LFS.
 If you have previously installed an old version of HPSXRP via the Git URL method and would like to upgrade to the latest version:
-1. Close Unity.
-2. Open the text file located in ``[Your Project Directory]/Packages/packages-lock.json``
-3. Delete the ``com.hauntedpsx.render-pipelines.psx`` json object from your packages-lock file and save it.
-4. Open Unity. The latest version will be automatically downloaded and installed.
+[Updating via the Git URL in Packages.json File Method](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Updating-Guide#updating-via-the-git-url-in-packagesjson-file-method)
 ***
 
 If the render pipeline was set up correctly, your editor window might look slightly different.
