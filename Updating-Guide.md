@@ -2,8 +2,18 @@ This guide will teach you how to update your project to the most recent version 
 
 **Before beginning the update process, ensure your Unity project is closed to decrease the risk of an issue occurring.**
 
+# Updating via Release .zip extraction into your Packages Folder.
+If you have previously installed an old version of HPSXRP via the [Release .zip extraction into your Packages folder method](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Installation-Guide#installation-via-release-zip-extraction-into-your-packages-folder-easy-recommended) and would like to upgrade to the latest version:
+1. Close Unity.
+2. Delete the ``com.hauntedpsx.render-pipelines.psx`` folder inside the ``[Your Project Directory]/Packages/`` folder.
+3. [Repeat the installation instructions outlined here.](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Installation-Guide#installation-via-release-zip-extraction-into-your-packages-folder-easy-recommended)
 ***
-# Updating in a 2020.1 Project
+
+# Updating via the Git URL in Packages.json file Method
+If you have previously installed an old version of HPSXRP via the [Installation via Git URL in Packages.json file](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Installation-Guide#installation-via-git-url-in-packagesjson-file-requires-git--git-lfs) method and would like to upgrade to the latest version:
+
+***
+### Updating in a 2020.1 or Newer Project
 In order to update your version of the HPS1RP, follow these steps:
 1. Open the text file located in ``[Your Project Directory]/Packages/packages-lock.json``
 2. In this text file, find the section that looks like this and delete it:
@@ -24,7 +34,7 @@ In order to update your version of the HPS1RP, follow these steps:
 ***
 
 ***
-# Updating in a 2019.3 Project
+### Updating in a 2019.3 Project
 In order to update your version of the HPS1RP, follow these steps:
 1. Open the text file located in ``[Your Project Directory]/Packages/manifest.json``
 2. Near the bottom of the text file, there should be a section labeled "lock". Inside of it, you need to delete a section of code that looks like this:
