@@ -1,4 +1,4 @@
-Installing the HPS1RP has been made simple so you can quickly jump in and start. 
+Installing the HPSXRP has been made simple so you can quickly jump in and start. 
 
 **Before beginning the installation steps, ensure your Unity project is closed to decrease the risk of an issue occurring.**
 
@@ -8,17 +8,39 @@ On Windows, Git can be downloaded and installed here: [https://git-scm.com/downl
 When installing, when you reach the **Select Components** screen in the install wizard, sure **Git LFS** is selected. 
 
 ***
-
+### Installation via Release .zip extraction into your Packages Folder. Easy. Recommended.
 In order to install in your project you'll want to:
-1. Open the text file located in ``[Your Project Directory]/Packages/manifest.json``
-2. Inside of the "dependencies" json object, add the line: ``"com.hauntedpsx.render-pipelines.psx":"https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx.git"``
-3. Save the file
-4. Open your project in Unity. It will automatically download the package from github and install it.
-5. You will now see a HauntedPS1 menu on your menu bar at the top of the Unity window. Click on: ``HauntedPS1 -> Create Haunted PS1 Render Pipeline Asset``
-6. You will now see a PSXRenderPipelineAsset.asset file in your "Assets" folder. You can move this wherever you want.
-7. Go to ``Edit -> Project Settings -> Graphics -> Scriptable Render Pipeline Settings``
-8. Select the PSXRenderPipelineAsset.asset file you created in step 6 and drag it into the property field in the inspector window displayed in step 7.
+1. Close Unity.
+2. Download the com.hauntedpsx.render-pipelines.psx.zip file from the latest **Release** on the [Releases Page](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/releases) . At the time of writing, that is [1.4.1](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/releases/download/1.4.1/com.hauntedpsx.render-pipelines.psx.zip)
+3. Unzip the contents into your ``[Your Project Directory]/Packages/`` folder.
+4. Open Unity. Unity will automatically install any Package placed inside your Packages folder.
+5. Go to ``Edit -> Project Settings -> Graphics -> Scriptable Render Pipeline Settings``
+6. Select the ``PSXRenderPipelineAsset.asset`` file inside your ``Packages/com.hauntedpsx.render-pipelines.psx/Runtime/RenderPipeline/`` folder and drag it into the property field in the inspector window displayed in step 5.
 
+### Updating via Release .zip extraction into your Packages Folder.
+If you have previously installed an old version of HPSXRP via the Release .zip extraction into your Packages Folder method and would like to upgrade to the latest version:
+1. Close Unity.
+2. Delete the ``com.hauntedpsx.render-pipelines.psx`` folder inside the ``[Your Project Directory]/Packages/`` folder.
+3. Repeat the installation instructions above.
+***
+
+***
+### Installation via Git URL in Packages.json file. Requires Git + Git LFS.
+In order to install in your project you'll want to:
+1. Close Unity.
+2. Open the text file located in ``[Your Project Directory]/Packages/manifest.json``
+3. Inside of the "dependencies" json object, add the line: ``"com.hauntedpsx.render-pipelines.psx":"https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx.git"``
+4. Save the file
+5. Open your project in Unity. It will automatically download the package from github and install it.
+6. Go to ``Edit -> Project Settings -> Graphics -> Scriptable Render Pipeline Settings``
+7. Select the PSXRenderPipelineAsset.asset file inside your Packages/com.hauntedpsx.render-pipelines.psx/Runtime/RenderPipeline/ folder and drag it into the property field in the inspector window displayed in step 5.
+
+### Updating via Git URL in Packages.json file. Requires Git + Git LFS.
+If you have previously installed an old version of HPSXRP via the Git URL method and would like to upgrade to the latest version:
+1. Close Unity.
+2. Open the text file located in ``[Your Project Directory]/Packages/packages-lock.json``
+3. Delete the ``com.hauntedpsx.render-pipelines.psx`` json object from your packages-lock file and save it.
+4. Open Unity. The latest version will be automatically downloaded and installed.
 ***
 
 If the render pipeline was set up correctly, your editor window might look slightly different. Continue on to [Setting Up A Basic Scene](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx) to learn how to start using the render pipeline in your project.
