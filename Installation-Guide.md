@@ -15,7 +15,7 @@ In order to install in your project you'll want to:
 3. Unzip the contents into your ``[Your Project Directory]/Packages/`` folder.
 4. Open Unity. Unity will automatically install any Package placed inside your Packages folder.
 5. Go to ``Edit -> Project Settings -> Graphics -> Scriptable Render Pipeline Settings``
-6. Select the ``PSXRenderPipelineAsset.asset`` file inside your ``Packages/com.hauntedpsx.render-pipelines.psx/Runtime/RenderPipeline/`` folder and drag it into the property field in the inspector window displayed in step 5.
+6. Select the ``PSXRenderPipeline.asset`` file inside your ``Packages/com.hauntedpsx.render-pipelines.psx/Runtime/RenderPipeline/`` folder and drag it into the property field in the inspector window displayed in step 5.
 
 ### Updating via Release .zip extraction into your Packages Folder.
 If you have previously installed an old version of HPSXRP via the Release .zip extraction into your Packages Folder method and would like to upgrade to the latest version: [Updating via Release .zip Extraction into your Packages Folder](https://github.com/pastasfuture/com.hauntedpsx.render-pipelines.psx/wiki/Updating-Guide#updating-via-release-zip-extraction-into-your-packages-folder)
